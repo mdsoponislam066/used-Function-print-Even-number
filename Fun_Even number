@@ -1,0 +1,16 @@
+/*Assignment -02
+print   Even number :1 to 100
+
+Md Sopon Islam; */
+
+void main() {
+  numberFun(1, 100);
+}
+
+numberFun(int x, int y) {
+  for (int a = x; a <= y; a++) {
+    if (a % 2 == 0) {
+      print(a);
+    }
+  }
+}
